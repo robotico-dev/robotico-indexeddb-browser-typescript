@@ -1,4 +1,4 @@
-# @robotico-dev/indexeddb-browser
+# @robotico/indexeddb-browser-typescript
 
 **Tech stack**
 
@@ -11,18 +11,18 @@
 [![IndexedDB](https://img.shields.io/badge/API-IndexedDB-FF6B00)](https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API)
 [![fake-indexeddb](https://img.shields.io/badge/test-fake--indexeddb-333333)](https://github.com/dumbmatter/fakeIndexedDB)
 [![Typedoc](https://img.shields.io/badge/docs-Typedoc-3178C6)](https://typedoc.org/)
-[![GitHub Packages](https://img.shields.io/badge/registry-GitHub%20Packages-24292e?logo=github)](https://github.com/orgs/robotico-dev/packages)
+[![robotico-downloads](https://img.shields.io/badge/registry-download.robotico.dev-0ea5e9?logo=npm)](https://download.robotico.dev/npm/)
 
 **Robotico ecosystem (published consumers on GitHub — roadmap):**  
-[![@robotico-dev/repository-indexeddb](https://img.shields.io/badge/npm-repository--indexeddb-3178C6?logo=npm)](https://github.com/robotico-dev/robotico-repository-indexeddb-typescript)
-[![@robotico-dev/outbox-indexeddb](https://img.shields.io/badge/npm-outbox--indexeddb-3178C6?logo=npm)](https://github.com/robotico-dev/robotico-outbox-indexeddb-typescript)
+[![@robotico/repository-indexeddb-typescript](https://img.shields.io/badge/npm-repository--indexeddb-3178C6?logo=npm)](https://brokkr.robotico.dev/robotico/robotico-repository-indexeddb-typescript)
+[![@robotico/outbox-indexeddb-typescript](https://img.shields.io/badge/npm-outbox--indexeddb-3178C6?logo=npm)](https://brokkr.robotico.dev/robotico/robotico-outbox-indexeddb-typescript)
 
 Shared **IndexedDB** helpers for Robotico browser packages: open a database, ensure an object store with `keyPath: "id"`, optional `onObjectStoreEnsured` for indexes/migrations, plus `idbGetAllRaw` / `idbRequestToPromise`.
 
 ## Used by
 
-- [`@robotico-dev/repository-indexeddb`](https://github.com/robotico-dev/robotico-repository-indexeddb-typescript)
-- [`@robotico-dev/outbox-indexeddb`](https://github.com/robotico-dev/robotico-outbox-indexeddb-typescript)
+- [`@robotico/repository-indexeddb-typescript`](https://brokkr.robotico.dev/robotico/robotico-repository-indexeddb-typescript)
+- [`@robotico/outbox-indexeddb-typescript`](https://brokkr.robotico.dev/robotico/robotico-outbox-indexeddb-typescript)
 
 ## License
 

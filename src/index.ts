@@ -1,5 +1,5 @@
 /**
- * @robotico-dev/indexeddb-browser — shared IndexedDB helpers for Robotico browser packages.
+ * @robotico/indexeddb-browser-typescript — shared IndexedDB helpers for Robotico browser packages.
  *
  * @packageDocumentation
  */
